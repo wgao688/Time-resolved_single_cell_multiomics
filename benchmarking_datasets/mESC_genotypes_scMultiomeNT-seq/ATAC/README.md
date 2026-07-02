@@ -1,12 +1,26 @@
-### running HOMER (do on PMACS)
+### ATAC analysis
 
-# build a background of ALL peaks tested in the DESeq2 run
-# (export every unique peak coord from DAR_res to all_peaks.bed the same way)
+### STEP 1: Load in fragment files and intersect with RNA adata
+```
+- 01_load_and_annotate_ATAC_count_matrix.ipynb
+- 01B_plot_ATAC_UMAP_by_genotype.ipynb
+```
+
+### STEP 2: Examine ATAC RNA library complexity
+```
+- 02_library_complexity_analysis.ipynb
+```
+
+### STEP 3-4: Generate pseudobulks and run DAR analysis for each genotype against WT
 
 ```
-findMotifsGenome.pl anticorr_Tet_DNMT.bed mm10 homer_anticorr_out/ \
-    -size 200 \
-    -bg all_peaks.bed \
-    -mask \
-    -p 8
+- 03_pseudobulking_for_DESeq2.ipynb
+- 04A_run_DAR_analysis.ipynb
+- 04B_annotate_peaks.ipynb
+```
+
+### STEP 5: Further analysis comparing DARs across genotypes
+
+```
+- 05_examine_ATAC_DARs.ipynb 
 ```
