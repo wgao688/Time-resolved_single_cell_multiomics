@@ -9,3 +9,4 @@ These are the subdirectories with the computational analyses in the manuscript:
 - `neuronal_stimulation`: analysis for scNT-seq3 and scMultiome NT-seq datasets of *in vitro* mouse cortical neuronal stimulation with potassium chloride (KCl). Corresponds to Main Figure 3 and Supplemental Figure 7.
 - `in_vivo_mouse_brain`: analysis for scNT-seq3 and scMultiome NT-seq datasets of *in vivo* mouse brain datasets. Corresponds to Main Figure 4 and Supplemental Figure 8. 
 - `human_cardiac_differentiation`: analysis for scNT-seq3 and scMultiome NT-seq datasets for human induced pluripotent stem cell (hiPSC) to cardiomyocyte differentiation. Corresponds to Main Figure 5 and Supplemental Figure 9. 
+- `helpful_10X_files`: includes whitelists for 10X Multiome, 10X 3'v4, and 10X 3'v4 on-chip multiplexing (OCM), as well as the ATAC-RNA barcode correspondence file.
