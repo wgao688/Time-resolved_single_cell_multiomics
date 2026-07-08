@@ -1,4 +1,4 @@
-<img width="468" height="13" alt="image" src="https://github.com/user-attachments/assets/46e42c5d-424d-4fc4-b796-fa7adf0c2cf6" />### Single-cell time-resolved transcriptomics and multiomics (scNT-seq3 and scMultiome NT-seq)
+### Single-cell time-resolved transcriptomics and multiomics (scNT-seq3 and scMultiome NT-seq)
 
 This is the Github repository for the manuscript **Time-resolved single-cell multimodal profiling reveal coordinated transcriptional and post-transcriptional regulatory dynamics**. 
 
