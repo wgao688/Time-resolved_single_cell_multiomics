@@ -10,3 +10,8 @@ These are the subdirectories with the computational analyses in the manuscript:
 - `in_vivo_mouse_brain`: analysis for scNT-seq3 and scMultiome NT-seq datasets of *in vivo* mouse brain datasets. Corresponds to Main Figure 4 and Supplemental Figure 8. 
 - `human_cardiac_differentiation`: analysis for scNT-seq3 and scMultiome NT-seq datasets for human induced pluripotent stem cell (hiPSC) to cardiomyocyte differentiation. Corresponds to Main Figure 5 and Supplemental Figure 9. 
 - `helpful_10X_files`: includes whitelists for 10X Multiome, 10X 3'v4, and 10X 3'v4 on-chip multiplexing (OCM), as well as the ATAC-RNA barcode correspondence file.
+
+Raw and processed data for this study can be downloaded in the Gene Expression Omnibus (GEO) at these accessions:
+- Method development and benchmarking studies: [GSE337873](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337873)
+- Mouse neuronal stimulation and in vivo mouse brain: [GSE337738](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337738)
+- Human in vitro cardiac differentiation: [GSE337544](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337544)
