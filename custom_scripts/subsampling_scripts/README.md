@@ -35,7 +35,7 @@ subsample_RNA.py: error: the following arguments are required: --r1, --r2, --bar
 
 Typically R1 corresponds to the cell barcode and UMI. R2 corresponds to the genomic sequence. We have provided the following example to further downsample raw scRNA-seq reads that we downsampled to 300 reads. To further downsample to 100 reads, run: 
 ```
-nohup python3 subsample_RNA.py --r1 RNA_subsampled_to_300_raw_reads/subsampled_to_300_R1.fastq.gz  --r2  RNA_subsampled_to_300_raw_reads/subsampled_to_300_R2.fastq.gz --barcode-length 16 --umi-length 12 --barcode-first --target-reads 100 --whitelist /home/william/cellranger-arc-2.0.2/lib/python/cellranger/barcodes/737K-arc-v1.txt  --outdir subsampled_to_10K_raw_reads --out-prefix subsampled_to_10K &
+nohup python3 subsample_RNA.py --r1 RNA_subsampled_to_300_raw_reads/subsampled_to_300_R1.fastq.gz  --r2  RNA_subsampled_to_300_raw_reads/subsampled_to_300_R2.fastq.gz --barcode-length 16 --umi-length 12 --barcode-first --target-reads 100 --whitelist /home/william/cellranger-arc-2.0.2/lib/python/cellranger/barcodes/737K-arc-v1.txt  --outdir subsampled_to_100_raw_reads --out-prefix subsampled_to_100 &
 ```
 
 Note that how the R1 encodes the CB+UMI can be tailored using `--barcode-length`, `--umi-length` and `--barcode-first` (if `TRUE`, then assumes the cell barcode is before the UMI).
