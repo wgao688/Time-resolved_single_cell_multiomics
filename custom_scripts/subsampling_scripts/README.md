@@ -20,7 +20,9 @@ python3 subsample_ATAC.py --r1 ATAC_subsampled_to_500_raw_reads/subsampled_to_50
 --r2 ATAC_subsampled_to_500_raw_reads/subsampled_to_500_R2.fastq.gz \
 --r3 ATAC_subsampled_to_500_raw_reads/subsampled_to_500_R3.fastq.gz \
 --i1 ATAC_subsampled_to_500_raw_reads/subsampled_to_500_I1.fastq.gz \
---barcode-start 8 --barcode-length 16 --barcode-revcomp --target-reads 100 --whitelist /home/william/cellranger-arc-2.0.2/lib/python/atac/barcodes/737K-arc-v1.txt --outdir subsampled_to_100_raw_reads --out-prefix subsampled_to_100
+--barcode-start 8 --barcode-length 16 --barcode-revcomp --target-reads 100 \
+--whitelist /home/william/cellranger-arc-2.0.2/lib/python/atac/barcodes/737K-arc-v1.txt \
+--outdir subsampled_to_100_raw_reads --out-prefix subsampled_to_100
 ```
 Note that the `--barcode-start 8` specifies that the ATAC barcode starts at the 9th nucleotide (0-indexed) for R2 and `--barcode-length 16` specifies that the barcode length is 16 nucleotides. `barcode-revcomp` specifies that it should be in the reverse complement to match with the `--whitelist` file.  
 
