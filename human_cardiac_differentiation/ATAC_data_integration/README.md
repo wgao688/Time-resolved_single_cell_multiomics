@@ -24,5 +24,5 @@ nohup python3 export_bigwig.py -a 03A_multiome_only_ATAC_adata.h5ad -g cell_type
 
 ### STEP 4: Update cell type labels; also run peakVI in the subdirectory
 
-- run peakVI in peakVI/ directory, since this results in more continuous ATAC embedding
+- run peakVI in `peakVI_analysis/` directory, since this results in more continuous ATAC embedding
 - run `04A_rename_cell_type.ipynb` to change the `non_CM` cell type to `Fibroblast` for clarity 
